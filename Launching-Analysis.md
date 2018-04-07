@@ -3,7 +3,9 @@ Steps:
 (1) Check that you have an appropriate Matlab install. You need to have:
 
 >Matlab 2018a (or above);
+
 >Parallel Computing Toolbox;
+
 >Global Optimisation Toolbox;
 
 (2) Download AstroEBSD, either from the git - or from a zip.
