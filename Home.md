@@ -1,5 +1,5 @@
 Welcome to the AstroEBSD wiki!
 
-If you are using this for the first time, please visit the getting started page.
+If you are using this for the first time, please visit the launching analysis page.
 
 This wiki will be updated as time progresses, if you queries in the first instance please contact Dr Ben Britton (b.britton@imperial.ac.uk) or use the 'issues' page of the GIT.
