@@ -1,6 +1,6 @@
 Welcome to the AstroEBSD wiki!
 
-You can find an ArXiv pre-print of the AstroEBSD article [here](https://arxiv.org/abs/1804.02602).
+You can find an ArXiv pre-print of the AstroEBSD article [here](https://arxiv.org/abs/1804.02602). You can find Ben's talk from the RMS EBSD 2018 meeting [here](https://drive.google.com/open?id=1y8bg9Z7nCA2p8EztNqHWdaUgDnfY0v4R).
 
 If you are using this for the first time, please visit the [launching analysis](https://github.com/benjaminbritton/AstroEBSD/wiki/Launching-Analysis) page.
 
